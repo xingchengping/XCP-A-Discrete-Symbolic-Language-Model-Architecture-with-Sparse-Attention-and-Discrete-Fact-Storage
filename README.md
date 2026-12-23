@@ -1,4 +1,4 @@
-# XCP，But our new architecture already differs from that version and has been fully trained under the same configuration at 100M. Results: +26.6pp next-byte, +22.1pp cross-template, and +48.8pp on 17 domains. See details: https://x.com/ChengpingXing/status/2134181405580276105，We have renamed XCP to RAVEL.
+# XCP，But our new architecture already differs from that version and has been fully trained under the same configuration at 100M. Results: +26.6pp next-byte, +22.1pp cross-template, and +48.8pp on 17 domains. See details: https://x.com/ChengpingXing/status/2134181405580276105 ，We have renamed XCP to RAVEL.
 **XCP** is a language-model **architecture** that reaches the same macroscopic
 behavior as a Transformer — text in, text out — through a completely different
 implementation: a **discrete-symbolic core** plus **sparse layers**, instead of
